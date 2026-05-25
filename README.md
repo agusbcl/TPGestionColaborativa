@@ -20,4 +20,4 @@ Dataset de ventas simuladas con registros diarios de ventas comerciales.
 1. Abrir Google Colab.  
 2. Clonar el repositorio:  
    ```bash
-   !git clone https://github.com/usuario/nombre-repo.git
+   !git clone https://github.com/agusbcl/TPGestionColaborativa
