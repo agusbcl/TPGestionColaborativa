@@ -1,0 +1,21 @@
+# Archivos temporales de Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Checkpoints de notebooks
+.ipynb_checkpoints/
+
+# Archivos de log
+*.log
+
+# Archivos de datos pesados (ejemplo CSV grandes, Excel)
+*.csv
+*.xlsx
+
+# Archivos de entorno
+.env
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
